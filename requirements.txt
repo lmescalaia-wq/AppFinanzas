@@ -1,0 +1,2 @@
+# Dependencias Python para APP FINANZAS
+# Agregar librerías necesarias aquí
